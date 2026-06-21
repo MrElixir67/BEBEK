@@ -1,0 +1,140 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+wheels/
+pip-log.txt
+pip-delete-this-directory.txt
+*.manifest
+*.spec
+*.whl
+MANIFEST
+
+# --- Virtual environments ---
+venv/
+.venv/
+env/
+envs/
+.envs/
+virtualenv/
+
+# --- Node / Next.js ---
+node_modules/
+.next/
+out/
+build/
+*.tsbuildinfo
+next-env.d.ts
+.eslintcache
+
+# --- Environment & Secrets ---
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+*.pem
+*.key
+*.cert
+*.crt
+*.p12
+*.pfx
+secrets/
+
+# --- Database ---
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# --- Evidence / Data (auto-generated) ---
+data/screenshots/
+data/evidence/
+data/models/
+data/training/
+*.jpg
+*.jpeg
+*.png
+!assets/*.png
+
+# --- Logs ---
+*.log
+*.log.*
+logs/
+access.log
+error.log
+
+# --- IDE / Editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+*.orig
+.project
+.classpath
+.settings/
+*.sublime-workspace
+*.sublime-project
+.NETCoreApp,Version=v*
+
+# --- OS files ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# --- Docker ---
+.dockerignore
+docker-compose.override.yml
+
+# --- Testing ---
+.pytest_cache/
+pytest_cache/
+__pytest_cache__/
+.coverage
+.coverage.*
+*.coverage
+.coverage-env
+htmlcov/
+coverage/
+.coverage-data/
+.cov/
+*.cover
+.mypy_cache/
+.ruff_cache/
+
+# --- TypeScript / JavaScript ---
+*.tsbuildinfo
+.eslintcache
+.stylelintcache
+.next/
+
+# --- AI / Opencode ---
+.opencode/
+
+# --- Playwright ---
+ms-playwright/
+
+# --- Misc ---
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
